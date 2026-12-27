@@ -74,3 +74,4 @@ class GameController: NSObject, ObservableObject, SCNSceneRendererDelegate, SCNP
         }
     }
 }
+
