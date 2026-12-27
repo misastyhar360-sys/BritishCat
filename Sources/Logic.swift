@@ -79,3 +79,4 @@ extension GameController {
         cameraNode.look(at: SCNVector3(t.position.x, t.position.y + 1, t.position.z))
     }
 }
+
