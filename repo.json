@@ -1,0 +1,15 @@
+{
+  "name": "HarmonyOS & ColorOS Clock",
+  "identifier": "local.harmony.clock",
+  "description": "Ровные вертикальные часы по левому краю с эффектом глубины",
+  "tweaks": [
+    {
+      "name": "Harmony Left Stack Clock",
+      "identifier": "local.harmony.leftclock",
+      "version": "1.1.0",
+      "author": "Custom",
+      "description": "Часы в ровный столбик слева с тенью глубины",
+      "script": "clock.js"
+    }
+  ]
+}
